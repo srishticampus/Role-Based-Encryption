@@ -1,0 +1,375 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{D256CDA9-8E35-4263-97D7-69F22EB5D982}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Data_Deduplication</RootNamespace>
+    <AssemblyName>Data Deduplication</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <TargetFrameworkProfile>
+    </TargetFrameworkProfile>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Admin_Download.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin_Download.Designer.cs">
+      <DependentUpon>Admin_Download.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin_fileread.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin_fileread.Designer.cs">
+      <DependentUpon>Admin_fileread.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin_Home.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin_Home.Designer.cs">
+      <DependentUpon>Admin_Home.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Attacker_BasePage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Attacker_BasePage.Designer.cs">
+      <DependentUpon>Attacker_BasePage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Attacker_Bruteforce.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Attacker_Bruteforce.Designer.cs">
+      <DependentUpon>Attacker_Bruteforce.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Attacker_FindResponses.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Attacker_FindResponses.Designer.cs">
+      <DependentUpon>Attacker_FindResponses.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Attacker_welcome.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Attacker_welcome.Designer.cs">
+      <DependentUpon>Attacker_welcome.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BaseConnection.cs" />
+    <Compile Include="BasePage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BasePage.Designer.cs">
+      <DependentUpon>BasePage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Crypto.cs" />
+    <Compile Include="Formdsd1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formdsd1.Designer.cs">
+      <DependentUpon>Formdsd1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Steganography.cs" />
+    <Compile Include="UserHome.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UserHome.Designer.cs">
+      <DependentUpon>UserHome.cs</DependentUpon>
+    </Compile>
+    <Compile Include="User_AlgorithmSelect.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User_AlgorithmSelect.Designer.cs">
+      <DependentUpon>User_AlgorithmSelect.cs</DependentUpon>
+    </Compile>
+    <Compile Include="User_ChunkDivision.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User_ChunkDivision.Designer.cs">
+      <DependentUpon>User_ChunkDivision.cs</DependentUpon>
+    </Compile>
+    <Compile Include="User_ChunkSHA256.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User_ChunkSHA256.Designer.cs">
+      <DependentUpon>User_ChunkSHA256.cs</DependentUpon>
+    </Compile>
+    <Compile Include="User_Decryption.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User_Decryption.Designer.cs">
+      <DependentUpon>User_Decryption.cs</DependentUpon>
+    </Compile>
+    <Compile Include="User_Download.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User_Download.Designer.cs">
+      <DependentUpon>User_Download.cs</DependentUpon>
+    </Compile>
+    <Compile Include="User_DuplicationCheck.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User_DuplicationCheck.Designer.cs">
+      <DependentUpon>User_DuplicationCheck.cs</DependentUpon>
+    </Compile>
+    <Compile Include="User_Encryption.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User_Encryption.Designer.cs">
+      <DependentUpon>User_Encryption.cs</DependentUpon>
+    </Compile>
+    <Compile Include="User_File_Read.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User_File_Read.Designer.cs">
+      <DependentUpon>User_File_Read.cs</DependentUpon>
+    </Compile>
+    <Compile Include="User_FinalUpload.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User_FinalUpload.Designer.cs">
+      <DependentUpon>User_FinalUpload.cs</DependentUpon>
+    </Compile>
+    <Compile Include="User_Home.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User_Home.Designer.cs">
+      <DependentUpon>User_Home.cs</DependentUpon>
+    </Compile>
+    <Compile Include="User_Registration.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User_Registration.Designer.cs">
+      <DependentUpon>User_Registration.cs</DependentUpon>
+    </Compile>
+    <Compile Include="User_Role_Based.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User_Role_Based.Designer.cs">
+      <DependentUpon>User_Role_Based.cs</DependentUpon>
+    </Compile>
+    <Compile Include="User_Steganography.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User_Steganography.Designer.cs">
+      <DependentUpon>User_Steganography.cs</DependentUpon>
+    </Compile>
+    <Compile Include="User_UploadFile.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User_UploadFile.Designer.cs">
+      <DependentUpon>User_UploadFile.cs</DependentUpon>
+    </Compile>
+    <Compile Include="User_Zeus_DuplicationCheck.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User_Zeus_DuplicationCheck.Designer.cs">
+      <DependentUpon>User_Zeus_DuplicationCheck.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Admin_Download.resx">
+      <DependentUpon>Admin_Download.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin_fileread.resx">
+      <DependentUpon>Admin_fileread.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin_Home.resx">
+      <DependentUpon>Admin_Home.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Attacker_BasePage.resx">
+      <DependentUpon>Attacker_BasePage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Attacker_Bruteforce.resx">
+      <DependentUpon>Attacker_Bruteforce.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Attacker_FindResponses.resx">
+      <DependentUpon>Attacker_FindResponses.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Attacker_welcome.resx">
+      <DependentUpon>Attacker_welcome.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BasePage.resx">
+      <DependentUpon>BasePage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formdsd1.resx">
+      <DependentUpon>Formdsd1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="UserHome.resx">
+      <DependentUpon>UserHome.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User_AlgorithmSelect.resx">
+      <DependentUpon>User_AlgorithmSelect.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User_ChunkDivision.resx">
+      <DependentUpon>User_ChunkDivision.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User_ChunkSHA256.resx">
+      <DependentUpon>User_ChunkSHA256.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User_Decryption.resx">
+      <DependentUpon>User_Decryption.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User_Download.resx">
+      <DependentUpon>User_Download.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User_DuplicationCheck.resx">
+      <DependentUpon>User_DuplicationCheck.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User_Encryption.resx">
+      <DependentUpon>User_Encryption.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User_File_Read.resx">
+      <DependentUpon>User_File_Read.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User_FinalUpload.resx">
+      <DependentUpon>User_FinalUpload.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User_Home.resx">
+      <DependentUpon>User_Home.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User_Registration.resx">
+      <DependentUpon>User_Registration.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User_Role_Based.resx">
+      <DependentUpon>User_Role_Based.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User_Steganography.resx">
+      <DependentUpon>User_Steganography.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User_UploadFile.resx">
+      <DependentUpon>User_UploadFile.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User_Zeus_DuplicationCheck.resx">
+      <DependentUpon>User_Zeus_DuplicationCheck.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="app.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Circle-icons-mail.svg.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cloud-flat.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\giphy.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\business-cloud-storage-img1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cloud-flat1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\HeftyDescriptiveChimneyswift-max-1mb.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\website-min.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\spec-png-1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tenor.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\loading-gears-animation-3.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cryptocurrency_bitcoin_hashing_hash_function-512.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\35771931234507.564a1d2403b3a.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\______.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hacker_hacking_laptop_security_threat_attack_by_undefined_undefined_gettyimages-962366210_2400x1600_cio_cw-100852252-large.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BareEarlyCanadagoose-size_restricted.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BareEarlyCanadagoose-size_restricted1.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BareEarlyCanadagoose-size_restricted2.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bg-250.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Laptop-11.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Group.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Vector-3.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

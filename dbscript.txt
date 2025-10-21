@@ -1,0 +1,78 @@
+USE [Datadeduplication]
+GO
+/****** Object:  Table [dbo].[files]    Script Date: 27-03-2025 13:07:30 ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+SET ANSI_PADDING ON
+GO
+CREATE TABLE [dbo].[files](
+	[Fileid] [int] NULL,
+	[Userid] [varchar](50) NULL,
+	[Path] [varchar](max) NULL,
+	[Method] [varchar](50) NULL
+) ON [PRIMARY] TEXTIMAGE_ON [PRIMARY]
+
+GO
+SET ANSI_PADDING OFF
+GO
+/****** Object:  Table [dbo].[User_Table]    Script Date: 27-03-2025 13:07:30 ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+SET ANSI_PADDING ON
+GO
+CREATE TABLE [dbo].[User_Table](
+	[Userid] [int] NULL,
+	[Name] [varchar](50) NULL,
+	[Emailid] [varchar](50) NULL,
+	[Mobile] [varchar](50) NULL,
+	[Username] [varchar](50) NULL,
+	[Password] [varchar](50) NULL
+) ON [PRIMARY]
+
+GO
+SET ANSI_PADDING OFF
+GO
+INSERT [dbo].[files] ([Fileid], [Userid], [Path], [Method]) VALUES (106, N'101', N'\Files\sdss-106.txt', N'Normal')
+GO
+INSERT [dbo].[files] ([Fileid], [Userid], [Path], [Method]) VALUES (107, N'101', N'\Files\edde-107.txt', N'Normal')
+GO
+INSERT [dbo].[files] ([Fileid], [Userid], [Path], [Method]) VALUES (108, N'101', N'\Files\scxzx-108.txt', N'Normal')
+GO
+INSERT [dbo].[files] ([Fileid], [Userid], [Path], [Method]) VALUES (109, N'101', N'\Files\SSDS-109.txt', N'Normal')
+GO
+INSERT [dbo].[files] ([Fileid], [Userid], [Path], [Method]) VALUES (110, N'101', N'\Files\my file-110.txt', N'Normal')
+GO
+INSERT [dbo].[files] ([Fileid], [Userid], [Path], [Method]) VALUES (111, N'101', N'\Files\my file-111.txt', N'Normal')
+GO
+INSERT [dbo].[files] ([Fileid], [Userid], [Path], [Method]) VALUES (112, N'101', N'\Files\dg-112.txt', N'Normal')
+GO
+INSERT [dbo].[files] ([Fileid], [Userid], [Path], [Method]) VALUES (113, N'101', N'\Files\fgg-113.txt', N'Normal')
+GO
+INSERT [dbo].[files] ([Fileid], [Userid], [Path], [Method]) VALUES (103, N'101', N'\Files\xvcv-103.txt', N'Normal')
+GO
+INSERT [dbo].[files] ([Fileid], [Userid], [Path], [Method]) VALUES (104, N'101', N'\Files\jise-104.txt', N'Normal')
+GO
+INSERT [dbo].[files] ([Fileid], [Userid], [Path], [Method]) VALUES (105, N'101', N'\Files\sanooj.txt-105.txt', N'Normal')
+GO
+INSERT [dbo].[files] ([Fileid], [Userid], [Path], [Method]) VALUES (114, N'101', N'\Files\sdsvv-114.txt', N'Normal')
+GO
+INSERT [dbo].[User_Table] ([Userid], [Name], [Emailid], [Mobile], [Username], [Password]) VALUES (101, N'jithin', N'jithin@gmail.com', N'9995812876', N'jithu', N'pwd')
+GO
+INSERT [dbo].[User_Table] ([Userid], [Name], [Emailid], [Mobile], [Username], [Password]) VALUES (102, N'gladys', N'gladys@gmail.com', N'9995871287', N'gladys', N'pwd')
+GO
+INSERT [dbo].[User_Table] ([Userid], [Name], [Emailid], [Mobile], [Username], [Password]) VALUES (103, N'Jeeva', N'', N'', N'', N'')
+GO
+INSERT [dbo].[User_Table] ([Userid], [Name], [Emailid], [Mobile], [Username], [Password]) VALUES (104, N'', N'', N'', N'', N'')
+GO
+INSERT [dbo].[User_Table] ([Userid], [Name], [Emailid], [Mobile], [Username], [Password]) VALUES (105, N'Jeeva', N'jeeva@gmail.com', N'9567903903', N'jeevaas', N'Pwd@123')
+GO
+INSERT [dbo].[User_Table] ([Userid], [Name], [Emailid], [Mobile], [Username], [Password]) VALUES (106, N'Jeeva A S', N'jeeva.as@gmail.com', N'9567903903', N'jeeva jithin', N'Pwd@123')
+GO
+INSERT [dbo].[User_Table] ([Userid], [Name], [Emailid], [Mobile], [Username], [Password]) VALUES (107, N'', N'', N'', N'', N'')
+GO
+INSERT [dbo].[User_Table] ([Userid], [Name], [Emailid], [Mobile], [Username], [Password]) VALUES (108, N'jjjj', N'jeeva@gmail.com', N'24534', N'jeeva jithin', N'111')
+GO

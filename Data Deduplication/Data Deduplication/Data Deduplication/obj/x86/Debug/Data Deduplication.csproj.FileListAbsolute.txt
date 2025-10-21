@@ -1,0 +1,130 @@
+E:\c#\projects\Data Deduplication\Data Deduplication\bin\Debug\Data Deduplication.exe
+E:\c#\projects\Data Deduplication\Data Deduplication\bin\Debug\Data Deduplication.pdb
+E:\c#\projects\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.Properties.Resources.resources
+E:\c#\projects\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_ChunkDivision.resources
+E:\c#\projects\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_ChunkSHA256.resources
+E:\c#\projects\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_DuplicationCheck.resources
+E:\c#\projects\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_File_Read.resources
+E:\c#\projects\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_Registration.resources
+E:\c#\projects\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_UploadFile.resources
+E:\c#\projects\Data Deduplication\Data Deduplication\obj\x86\Debug\Data Deduplication.csproj.GenerateResource.Cache
+E:\c#\projects\Data Deduplication\Data Deduplication\obj\x86\Debug\Data Deduplication.exe
+E:\c#\projects\Data Deduplication\Data Deduplication\obj\x86\Debug\Data Deduplication.pdb
+E:\c#\projects\Data Deduplication\Data Deduplication\obj\x86\Debug\Data Deduplication.csprojResolveAssemblyReference.cache
+E:\c#\projects\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_FinalUpload.resources
+E:\c#\projects\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_AlgorithmSelect.resources
+E:\c#\projects\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_Zeus_DuplicationCheck.resources
+E:\c#\projects\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.Attacker_FindResponses.resources
+E:\c#\projects\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.BasePage.resources
+E:\c#\projects\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.UserHome.resources
+E:\C#\projects\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.Formdsd1.resources
+D:\projects\2021\dotnet\Data Deduplication\Data Deduplication\obj\x86\Debug\Data Deduplication.exe
+D:\projects\2021\dotnet\Data Deduplication\Data Deduplication\obj\x86\Debug\Data Deduplication.pdb
+D:\projects\2021\dotnet\Data Deduplication\Data Deduplication\bin\Debug\Data Deduplication.exe
+D:\projects\2021\dotnet\Data Deduplication\Data Deduplication\bin\Debug\Data Deduplication.pdb
+D:\projects\2021\dotnet\Data Deduplication\Data Deduplication\obj\x86\Debug\Data Deduplication.csprojResolveAssemblyReference.cache
+D:\projects\2021\dotnet\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.Attacker_FindResponses.resources
+D:\projects\2021\dotnet\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.BasePage.resources
+D:\projects\2021\dotnet\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.Formdsd1.resources
+D:\projects\2021\dotnet\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.Properties.Resources.resources
+D:\projects\2021\dotnet\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.UserHome.resources
+D:\projects\2021\dotnet\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_AlgorithmSelect.resources
+D:\projects\2021\dotnet\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_ChunkDivision.resources
+D:\projects\2021\dotnet\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_ChunkSHA256.resources
+D:\projects\2021\dotnet\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_DuplicationCheck.resources
+D:\projects\2021\dotnet\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_File_Read.resources
+D:\projects\2021\dotnet\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_FinalUpload.resources
+D:\projects\2021\dotnet\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_Registration.resources
+D:\projects\2021\dotnet\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_UploadFile.resources
+D:\projects\2021\dotnet\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_Zeus_DuplicationCheck.resources
+D:\projects\2021\dotnet\Data Deduplication\Data Deduplication\obj\x86\Debug\Data Deduplication.csproj.GenerateResource.Cache
+D:\projects\2021\dotnet\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_Download.resources
+D:\projects\2021\dotnet\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.Attacker_BasePage.resources
+D:\projects\2021\dotnet\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.Attacker_welcome.resources
+D:\projects\2021\dotnet\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.Attacker_Bruteforce.resources
+C:\Users\jithi\Downloads\Data Deduplication\Data Deduplication\Data Deduplication\bin\Debug\Data Deduplication.exe
+C:\Users\jithi\Downloads\Data Deduplication\Data Deduplication\Data Deduplication\bin\Debug\Data Deduplication.pdb
+C:\Users\jithi\Downloads\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data Deduplication.csprojAssemblyReference.cache
+C:\Users\jithi\Downloads\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.Attacker_BasePage.resources
+C:\Users\jithi\Downloads\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.Attacker_Bruteforce.resources
+C:\Users\jithi\Downloads\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.Attacker_FindResponses.resources
+C:\Users\jithi\Downloads\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.Attacker_welcome.resources
+C:\Users\jithi\Downloads\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.BasePage.resources
+C:\Users\jithi\Downloads\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.Formdsd1.resources
+C:\Users\jithi\Downloads\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.Properties.Resources.resources
+C:\Users\jithi\Downloads\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.UserHome.resources
+C:\Users\jithi\Downloads\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_AlgorithmSelect.resources
+C:\Users\jithi\Downloads\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_ChunkDivision.resources
+C:\Users\jithi\Downloads\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_ChunkSHA256.resources
+C:\Users\jithi\Downloads\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_Download.resources
+C:\Users\jithi\Downloads\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_DuplicationCheck.resources
+C:\Users\jithi\Downloads\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_File_Read.resources
+C:\Users\jithi\Downloads\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_FinalUpload.resources
+C:\Users\jithi\Downloads\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_Registration.resources
+C:\Users\jithi\Downloads\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_UploadFile.resources
+C:\Users\jithi\Downloads\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_Zeus_DuplicationCheck.resources
+C:\Users\jithi\Downloads\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data Deduplication.csproj.GenerateResource.cache
+C:\Users\jithi\Downloads\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data Deduplication.csproj.CoreCompileInputs.cache
+C:\Users\jithi\Downloads\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data Deduplication.exe
+C:\Users\jithi\Downloads\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data Deduplication.pdb
+E:\works\projects\dotnet\Data Deduplication\Data Deduplication\Data Deduplication\bin\Debug\Data Deduplication.exe
+E:\works\projects\dotnet\Data Deduplication\Data Deduplication\Data Deduplication\bin\Debug\Data Deduplication.pdb
+E:\works\projects\dotnet\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data Deduplication.csprojAssemblyReference.cache
+E:\works\projects\dotnet\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.Attacker_BasePage.resources
+E:\works\projects\dotnet\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.Attacker_Bruteforce.resources
+E:\works\projects\dotnet\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.Attacker_FindResponses.resources
+E:\works\projects\dotnet\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.Attacker_welcome.resources
+E:\works\projects\dotnet\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.BasePage.resources
+E:\works\projects\dotnet\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.Formdsd1.resources
+E:\works\projects\dotnet\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.Properties.Resources.resources
+E:\works\projects\dotnet\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.UserHome.resources
+E:\works\projects\dotnet\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_AlgorithmSelect.resources
+E:\works\projects\dotnet\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_ChunkDivision.resources
+E:\works\projects\dotnet\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_ChunkSHA256.resources
+E:\works\projects\dotnet\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_Download.resources
+E:\works\projects\dotnet\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_DuplicationCheck.resources
+E:\works\projects\dotnet\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_File_Read.resources
+E:\works\projects\dotnet\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_FinalUpload.resources
+E:\works\projects\dotnet\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_Registration.resources
+E:\works\projects\dotnet\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_UploadFile.resources
+E:\works\projects\dotnet\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_Zeus_DuplicationCheck.resources
+E:\works\projects\dotnet\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data Deduplication.csproj.GenerateResource.cache
+E:\works\projects\dotnet\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data Deduplication.csproj.CoreCompileInputs.cache
+E:\works\projects\dotnet\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data Deduplication.exe
+E:\works\projects\dotnet\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data Deduplication.pdb
+E:\works\projects\dotnet\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_Encryption.resources
+E:\works\projects\dotnet\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_Decryption.resources
+E:\works\projects\dotnet\Role Based Encryption\Data Deduplication\Data Deduplication\Data Deduplication\bin\Debug\Data Deduplication.exe.config
+E:\works\projects\dotnet\Role Based Encryption\Data Deduplication\Data Deduplication\Data Deduplication\bin\Debug\Data Deduplication.exe
+E:\works\projects\dotnet\Role Based Encryption\Data Deduplication\Data Deduplication\Data Deduplication\bin\Debug\Data Deduplication.pdb
+E:\works\projects\dotnet\Role Based Encryption\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data Deduplication.csproj.AssemblyReference.cache
+E:\works\projects\dotnet\Role Based Encryption\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.Attacker_BasePage.resources
+E:\works\projects\dotnet\Role Based Encryption\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.Attacker_Bruteforce.resources
+E:\works\projects\dotnet\Role Based Encryption\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.Attacker_FindResponses.resources
+E:\works\projects\dotnet\Role Based Encryption\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.Attacker_welcome.resources
+E:\works\projects\dotnet\Role Based Encryption\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.BasePage.resources
+E:\works\projects\dotnet\Role Based Encryption\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.Formdsd1.resources
+E:\works\projects\dotnet\Role Based Encryption\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.Properties.Resources.resources
+E:\works\projects\dotnet\Role Based Encryption\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.UserHome.resources
+E:\works\projects\dotnet\Role Based Encryption\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_AlgorithmSelect.resources
+E:\works\projects\dotnet\Role Based Encryption\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_ChunkDivision.resources
+E:\works\projects\dotnet\Role Based Encryption\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_ChunkSHA256.resources
+E:\works\projects\dotnet\Role Based Encryption\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_Decryption.resources
+E:\works\projects\dotnet\Role Based Encryption\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_Download.resources
+E:\works\projects\dotnet\Role Based Encryption\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_DuplicationCheck.resources
+E:\works\projects\dotnet\Role Based Encryption\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_Encryption.resources
+E:\works\projects\dotnet\Role Based Encryption\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_File_Read.resources
+E:\works\projects\dotnet\Role Based Encryption\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_FinalUpload.resources
+E:\works\projects\dotnet\Role Based Encryption\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_Registration.resources
+E:\works\projects\dotnet\Role Based Encryption\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_UploadFile.resources
+E:\works\projects\dotnet\Role Based Encryption\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_Zeus_DuplicationCheck.resources
+E:\works\projects\dotnet\Role Based Encryption\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data Deduplication.csproj.GenerateResource.cache
+E:\works\projects\dotnet\Role Based Encryption\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data Deduplication.csproj.CoreCompileInputs.cache
+E:\works\projects\dotnet\Role Based Encryption\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data Deduplication.exe
+E:\works\projects\dotnet\Role Based Encryption\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data Deduplication.pdb
+E:\works\projects\dotnet\Role Based Encryption\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_Role_Based.resources
+E:\works\projects\dotnet\Role Based Encryption\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_Steganography.resources
+E:\works\projects\dotnet\Role Based Encryption\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.Admin_Download.resources
+E:\works\projects\dotnet\Role Based Encryption\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.Admin_fileread.resources
+E:\works\projects\dotnet\Role Based Encryption\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.User_Home.resources
+E:\works\projects\dotnet\Role Based Encryption\Data Deduplication\Data Deduplication\Data Deduplication\obj\x86\Debug\Data_Deduplication.Admin_Home.resources

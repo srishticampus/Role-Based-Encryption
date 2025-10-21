@@ -1,0 +1,721 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\data deduplication\\user_home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|solutionrelative:data deduplication\\user_home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\data deduplication\\basepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|solutionrelative:data deduplication\\basepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\data deduplication\\basepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|solutionrelative:data deduplication\\basepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|e:\\works\\projects\\dotnet\\role based encryption\\data deduplication\\data deduplication\\data deduplication\\user_uploadfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|solutionrelative:data deduplication\\user_uploadfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\data deduplication\\user_finalupload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|solutionrelative:data deduplication\\user_finalupload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\data deduplication\\user_finalupload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|solutionrelative:data deduplication\\user_finalupload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\data deduplication\\user_file_read.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|solutionrelative:data deduplication\\user_file_read.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\data deduplication\\user_file_read.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|solutionrelative:data deduplication\\user_file_read.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\data deduplication\\user_encryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|solutionrelative:data deduplication\\user_encryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\data deduplication\\user_encryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|solutionrelative:data deduplication\\user_encryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\data deduplication\\user_duplicationcheck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|solutionrelative:data deduplication\\user_duplicationcheck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\data deduplication\\user_duplicationcheck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|solutionrelative:data deduplication\\user_duplicationcheck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\data deduplication\\user_download.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|solutionrelative:data deduplication\\user_download.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\data deduplication\\user_download.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|solutionrelative:data deduplication\\user_download.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\data deduplication\\user_decryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|solutionrelative:data deduplication\\user_decryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\data deduplication\\user_decryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|solutionrelative:data deduplication\\user_decryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\data deduplication\\user_chunksha256.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|solutionrelative:data deduplication\\user_chunksha256.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\data deduplication\\user_chunksha256.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|solutionrelative:data deduplication\\user_chunksha256.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\data deduplication\\user_chunkdivision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|solutionrelative:data deduplication\\user_chunkdivision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\data deduplication\\user_chunkdivision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|solutionrelative:data deduplication\\user_chunkdivision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\data deduplication\\steganography.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|solutionrelative:data deduplication\\steganography.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\data deduplication\\crypto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|solutionrelative:data deduplication\\crypto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\data deduplication\\baseconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|solutionrelative:data deduplication\\baseconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\data deduplication\\admin_home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|solutionrelative:data deduplication\\admin_home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\data deduplication\\admin_fileread.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|solutionrelative:data deduplication\\admin_fileread.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\data deduplication\\admin_fileread.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|solutionrelative:data deduplication\\admin_fileread.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\data deduplication\\admin_download.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|solutionrelative:data deduplication\\admin_download.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\data deduplication\\admin_download.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|solutionrelative:data deduplication\\admin_download.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\data deduplication\\user_role_based.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|solutionrelative:data deduplication\\user_role_based.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\data deduplication\\user_algorithmselect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|solutionrelative:data deduplication\\user_algorithmselect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\data deduplication\\user_home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|solutionrelative:data deduplication\\user_home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\data deduplication\\user_home.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|solutionrelative:data deduplication\\user_home.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\data deduplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|solutionrelative:data deduplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\data deduplication\\userhome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|solutionrelative:data deduplication\\userhome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\data deduplication\\user_steganography.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|solutionrelative:data deduplication\\user_steganography.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\data deduplication\\attacker_bruteforce.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|solutionrelative:data deduplication\\attacker_bruteforce.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\data deduplication\\attacker_basepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|solutionrelative:data deduplication\\attacker_basepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\data deduplication\\userhome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|solutionrelative:data deduplication\\userhome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\data deduplication\\user_role_based.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|solutionrelative:data deduplication\\user_role_based.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\data deduplication\\user_registration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|solutionrelative:data deduplication\\user_registration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\data deduplication\\formdsd1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|solutionrelative:data deduplication\\formdsd1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\data deduplication\\user_steganography.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|solutionrelative:data deduplication\\user_steganography.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|Data Deduplication||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\data deduplication\\user_algorithmselect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|solutionrelative:data deduplication\\user_algorithmselect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\data deduplication\\attacker_findresponses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D256CDA9-8E35-4263-97D7-69F22EB5D982}|Data Deduplication\\Data Deduplication.csproj|solutionrelative:data deduplication\\attacker_findresponses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BasePage.cs [Design]",
+              "DocumentMoniker": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\BasePage.cs",
+              "RelativeDocumentMoniker": "Data Deduplication\\BasePage.cs",
+              "ToolTip": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\BasePage.cs [Design]",
+              "RelativeToolTip": "Data Deduplication\\BasePage.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T04:38:20.389Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BasePage.cs",
+              "DocumentMoniker": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\BasePage.cs",
+              "RelativeDocumentMoniker": "Data Deduplication\\BasePage.cs",
+              "ToolTip": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\BasePage.cs",
+              "RelativeToolTip": "Data Deduplication\\BasePage.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAA+wDAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T07:59:27.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "User_File_Read.cs",
+              "DocumentMoniker": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_File_Read.cs",
+              "RelativeDocumentMoniker": "Data Deduplication\\User_File_Read.cs",
+              "ToolTip": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_File_Read.cs",
+              "RelativeToolTip": "Data Deduplication\\User_File_Read.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAswCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T04:40:37.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "User_File_Read.cs [Design]",
+              "DocumentMoniker": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_File_Read.cs",
+              "RelativeDocumentMoniker": "Data Deduplication\\User_File_Read.cs",
+              "ToolTip": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_File_Read.cs [Design]",
+              "RelativeToolTip": "Data Deduplication\\User_File_Read.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T04:39:03.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "User_Home.cs",
+              "DocumentMoniker": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_Home.cs",
+              "RelativeDocumentMoniker": "Data Deduplication\\User_Home.cs",
+              "ToolTip": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_Home.cs",
+              "RelativeToolTip": "Data Deduplication\\User_Home.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAIAwwBQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T08:19:00.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "User_FinalUpload.cs [Design]",
+              "DocumentMoniker": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_FinalUpload.cs",
+              "RelativeDocumentMoniker": "Data Deduplication\\User_FinalUpload.cs",
+              "ToolTip": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_FinalUpload.cs [Design]",
+              "RelativeToolTip": "Data Deduplication\\User_FinalUpload.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T04:46:57.635Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User_UploadFile.cs [Design]",
+              "DocumentMoniker": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_UploadFile.cs",
+              "RelativeDocumentMoniker": "Data Deduplication\\User_UploadFile.cs",
+              "ToolTip": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_UploadFile.cs [Design]",
+              "RelativeToolTip": "Data Deduplication\\User_UploadFile.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T07:00:58.315Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "User_FinalUpload.cs",
+              "DocumentMoniker": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_FinalUpload.cs",
+              "RelativeDocumentMoniker": "Data Deduplication\\User_FinalUpload.cs",
+              "ToolTip": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_FinalUpload.cs",
+              "RelativeToolTip": "Data Deduplication\\User_FinalUpload.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAADwv1AAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T06:07:11.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "User_Encryption.cs",
+              "DocumentMoniker": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_Encryption.cs",
+              "RelativeDocumentMoniker": "Data Deduplication\\User_Encryption.cs",
+              "ToolTip": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_Encryption.cs",
+              "RelativeToolTip": "Data Deduplication\\User_Encryption.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAswC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-18T04:54:04.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "User_Encryption.cs [Design]",
+              "DocumentMoniker": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_Encryption.cs",
+              "RelativeDocumentMoniker": "Data Deduplication\\User_Encryption.cs",
+              "ToolTip": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_Encryption.cs [Design]",
+              "RelativeToolTip": "Data Deduplication\\User_Encryption.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-18T04:54:02.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "User_DuplicationCheck.cs",
+              "DocumentMoniker": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_DuplicationCheck.cs",
+              "RelativeDocumentMoniker": "Data Deduplication\\User_DuplicationCheck.cs",
+              "ToolTip": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_DuplicationCheck.cs",
+              "RelativeToolTip": "Data Deduplication\\User_DuplicationCheck.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAIwIEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T04:46:40.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "User_DuplicationCheck.cs [Design]",
+              "DocumentMoniker": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_DuplicationCheck.cs",
+              "RelativeDocumentMoniker": "Data Deduplication\\User_DuplicationCheck.cs",
+              "ToolTip": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_DuplicationCheck.cs [Design]",
+              "RelativeToolTip": "Data Deduplication\\User_DuplicationCheck.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T04:46:36.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "User_Download.cs",
+              "DocumentMoniker": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_Download.cs",
+              "RelativeDocumentMoniker": "Data Deduplication\\User_Download.cs",
+              "ToolTip": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_Download.cs",
+              "RelativeToolTip": "Data Deduplication\\User_Download.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAIwGEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T06:58:54.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "User_Decryption.cs",
+              "DocumentMoniker": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_Decryption.cs",
+              "RelativeDocumentMoniker": "Data Deduplication\\User_Decryption.cs",
+              "ToolTip": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_Decryption.cs",
+              "RelativeToolTip": "Data Deduplication\\User_Decryption.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAwwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T08:14:36.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "User_Decryption.cs [Design]",
+              "DocumentMoniker": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_Decryption.cs",
+              "RelativeDocumentMoniker": "Data Deduplication\\User_Decryption.cs",
+              "ToolTip": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_Decryption.cs [Design]",
+              "RelativeToolTip": "Data Deduplication\\User_Decryption.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-18T04:53:57.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "User_ChunkSHA256.cs",
+              "DocumentMoniker": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_ChunkSHA256.cs",
+              "RelativeDocumentMoniker": "Data Deduplication\\User_ChunkSHA256.cs",
+              "ToolTip": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_ChunkSHA256.cs",
+              "RelativeToolTip": "Data Deduplication\\User_ChunkSHA256.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAIwGwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T04:46:03.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "User_Download.cs [Design]",
+              "DocumentMoniker": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_Download.cs",
+              "RelativeDocumentMoniker": "Data Deduplication\\User_Download.cs",
+              "ToolTip": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_Download.cs [Design]",
+              "RelativeToolTip": "Data Deduplication\\User_Download.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T04:38:15.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "User_ChunkSHA256.cs [Design]",
+              "DocumentMoniker": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_ChunkSHA256.cs",
+              "RelativeDocumentMoniker": "Data Deduplication\\User_ChunkSHA256.cs",
+              "ToolTip": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_ChunkSHA256.cs [Design]",
+              "RelativeToolTip": "Data Deduplication\\User_ChunkSHA256.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T04:38:12.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "User_ChunkDivision.cs",
+              "DocumentMoniker": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_ChunkDivision.cs",
+              "RelativeDocumentMoniker": "Data Deduplication\\User_ChunkDivision.cs",
+              "ToolTip": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_ChunkDivision.cs",
+              "RelativeToolTip": "Data Deduplication\\User_ChunkDivision.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAwwDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T04:45:48.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "User_ChunkDivision.cs [Design]",
+              "DocumentMoniker": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_ChunkDivision.cs",
+              "RelativeDocumentMoniker": "Data Deduplication\\User_ChunkDivision.cs",
+              "ToolTip": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_ChunkDivision.cs [Design]",
+              "RelativeToolTip": "Data Deduplication\\User_ChunkDivision.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T04:38:11.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Steganography.cs",
+              "DocumentMoniker": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\Steganography.cs",
+              "RelativeDocumentMoniker": "Data Deduplication\\Steganography.cs",
+              "ToolTip": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\Steganography.cs",
+              "RelativeToolTip": "Data Deduplication\\Steganography.cs",
+              "ViewState": "AgIAAMYAAAAAAAAAAADwv98AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T06:11:07.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Crypto.cs",
+              "DocumentMoniker": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\Crypto.cs",
+              "RelativeDocumentMoniker": "Data Deduplication\\Crypto.cs",
+              "ToolTip": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\Crypto.cs",
+              "RelativeToolTip": "Data Deduplication\\Crypto.cs",
+              "ViewState": "AgIAAJ0AAAAAAAAAAADwv7YAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T07:59:20.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "BaseConnection.cs",
+              "DocumentMoniker": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\BaseConnection.cs",
+              "RelativeDocumentMoniker": "Data Deduplication\\BaseConnection.cs",
+              "ToolTip": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\BaseConnection.cs",
+              "RelativeToolTip": "Data Deduplication\\BaseConnection.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAswC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T07:23:51.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Admin_Home.cs [Design]",
+              "DocumentMoniker": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\Admin_Home.cs",
+              "RelativeDocumentMoniker": "Data Deduplication\\Admin_Home.cs",
+              "ToolTip": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\Admin_Home.cs [Design]",
+              "RelativeToolTip": "Data Deduplication\\Admin_Home.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T07:57:20.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Admin_fileread.cs",
+              "DocumentMoniker": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\Admin_fileread.cs",
+              "RelativeDocumentMoniker": "Data Deduplication\\Admin_fileread.cs",
+              "ToolTip": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\Admin_fileread.cs",
+              "RelativeToolTip": "Data Deduplication\\Admin_fileread.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAswEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T08:06:36.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Admin_fileread.cs [Design]",
+              "DocumentMoniker": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\Admin_fileread.cs",
+              "RelativeDocumentMoniker": "Data Deduplication\\Admin_fileread.cs",
+              "ToolTip": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\Admin_fileread.cs [Design]",
+              "RelativeToolTip": "Data Deduplication\\Admin_fileread.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T08:04:13.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Admin_Download.cs",
+              "DocumentMoniker": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\Admin_Download.cs",
+              "RelativeDocumentMoniker": "Data Deduplication\\Admin_Download.cs",
+              "ToolTip": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\Admin_Download.cs",
+              "RelativeToolTip": "Data Deduplication\\Admin_Download.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAADwv1MAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T07:31:56.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Admin_Download.cs [Design]",
+              "DocumentMoniker": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\Admin_Download.cs",
+              "RelativeDocumentMoniker": "Data Deduplication\\Admin_Download.cs",
+              "ToolTip": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\Admin_Download.cs [Design]",
+              "RelativeToolTip": "Data Deduplication\\Admin_Download.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T07:27:02.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "User_Role_Based.cs [Design]",
+              "DocumentMoniker": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_Role_Based.cs",
+              "RelativeDocumentMoniker": "Data Deduplication\\User_Role_Based.cs",
+              "ToolTip": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_Role_Based.cs [Design]",
+              "RelativeToolTip": "Data Deduplication\\User_Role_Based.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T04:55:20.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "User_AlgorithmSelect.cs [Design]",
+              "DocumentMoniker": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_AlgorithmSelect.cs",
+              "RelativeDocumentMoniker": "Data Deduplication\\User_AlgorithmSelect.cs",
+              "ToolTip": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_AlgorithmSelect.cs [Design]",
+              "RelativeToolTip": "Data Deduplication\\User_AlgorithmSelect.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T04:38:10.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "User_Home.cs [Design]",
+              "DocumentMoniker": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_Home.cs",
+              "RelativeDocumentMoniker": "Data Deduplication\\User_Home.cs",
+              "ToolTip": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_Home.cs [Design]",
+              "RelativeToolTip": "Data Deduplication\\User_Home.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T08:17:39.018Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "User_Home.Designer.cs",
+              "DocumentMoniker": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_Home.Designer.cs",
+              "RelativeDocumentMoniker": "Data Deduplication\\User_Home.Designer.cs",
+              "ToolTip": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_Home.Designer.cs",
+              "RelativeToolTip": "Data Deduplication\\User_Home.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T08:24:58.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\Program.cs",
+              "RelativeDocumentMoniker": "Data Deduplication\\Program.cs",
+              "ToolTip": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\Program.cs",
+              "RelativeToolTip": "Data Deduplication\\Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T05:44:18.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "UserHome.cs [Design]",
+              "DocumentMoniker": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\UserHome.cs",
+              "RelativeDocumentMoniker": "Data Deduplication\\UserHome.cs",
+              "ToolTip": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\UserHome.cs [Design]",
+              "RelativeToolTip": "Data Deduplication\\UserHome.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T04:36:30.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "User_Steganography.cs [Design]",
+              "DocumentMoniker": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_Steganography.cs",
+              "RelativeDocumentMoniker": "Data Deduplication\\User_Steganography.cs",
+              "ToolTip": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_Steganography.cs [Design]",
+              "RelativeToolTip": "Data Deduplication\\User_Steganography.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T05:59:39.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Attacker_Bruteforce.cs [Design]",
+              "DocumentMoniker": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\Attacker_Bruteforce.cs",
+              "RelativeDocumentMoniker": "Data Deduplication\\Attacker_Bruteforce.cs",
+              "ToolTip": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\Attacker_Bruteforce.cs [Design]",
+              "RelativeToolTip": "Data Deduplication\\Attacker_Bruteforce.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T08:04:46.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Attacker_BasePage.cs [Design]",
+              "DocumentMoniker": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\Attacker_BasePage.cs",
+              "RelativeDocumentMoniker": "Data Deduplication\\Attacker_BasePage.cs",
+              "ToolTip": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\Attacker_BasePage.cs [Design]",
+              "RelativeToolTip": "Data Deduplication\\Attacker_BasePage.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T08:04:43.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "UserHome.cs",
+              "DocumentMoniker": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\UserHome.cs",
+              "RelativeDocumentMoniker": "Data Deduplication\\UserHome.cs",
+              "ToolTip": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\UserHome.cs",
+              "RelativeToolTip": "Data Deduplication\\UserHome.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAmwB8AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T07:57:29.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "User_Role_Based.cs",
+              "DocumentMoniker": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_Role_Based.cs",
+              "RelativeDocumentMoniker": "Data Deduplication\\User_Role_Based.cs",
+              "ToolTip": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_Role_Based.cs",
+              "RelativeToolTip": "Data Deduplication\\User_Role_Based.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAuwGAAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T05:42:56.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "User_Registration.cs [Design]",
+              "DocumentMoniker": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_Registration.cs",
+              "RelativeDocumentMoniker": "Data Deduplication\\User_Registration.cs",
+              "ToolTip": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_Registration.cs [Design]",
+              "RelativeToolTip": "Data Deduplication\\User_Registration.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T07:09:42.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Formdsd1.cs [Design]",
+              "DocumentMoniker": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\Formdsd1.cs",
+              "RelativeDocumentMoniker": "Data Deduplication\\Formdsd1.cs",
+              "ToolTip": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\Formdsd1.cs [Design]",
+              "RelativeToolTip": "Data Deduplication\\Formdsd1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T07:09:35.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "User_Steganography.cs",
+              "DocumentMoniker": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_Steganography.cs",
+              "RelativeDocumentMoniker": "Data Deduplication\\User_Steganography.cs",
+              "ToolTip": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_Steganography.cs",
+              "RelativeToolTip": "Data Deduplication\\User_Steganography.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAiwFIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T06:11:04.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Data Deduplication",
+              "DocumentMoniker": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\Data Deduplication.csproj",
+              "RelativeDocumentMoniker": "Data Deduplication\\Data Deduplication.csproj",
+              "ToolTip": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\Data Deduplication.csproj",
+              "RelativeToolTip": "Data Deduplication\\Data Deduplication.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-03-24T06:43:06.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "User_AlgorithmSelect.cs",
+              "DocumentMoniker": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_AlgorithmSelect.cs",
+              "RelativeDocumentMoniker": "Data Deduplication\\User_AlgorithmSelect.cs",
+              "ToolTip": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\User_AlgorithmSelect.cs",
+              "RelativeToolTip": "Data Deduplication\\User_AlgorithmSelect.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAmwBYAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T04:46:27.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Attacker_FindResponses.cs [Design]",
+              "DocumentMoniker": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\Attacker_FindResponses.cs",
+              "RelativeDocumentMoniker": "Data Deduplication\\Attacker_FindResponses.cs",
+              "ToolTip": "E:\\works\\projects\\dotnet\\Role Based Encryption\\Data Deduplication\\Data Deduplication\\Data Deduplication\\Attacker_FindResponses.cs [Design]",
+              "RelativeToolTip": "Data Deduplication\\Attacker_FindResponses.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T04:55:37.067Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
